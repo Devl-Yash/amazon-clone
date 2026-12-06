@@ -18,29 +18,39 @@ header {
     flex-wrap: wrap;
     gap: 12px;
     background-color: #131921;
-    color: white;
     width: 100%;
-    padding: 12px 20px;
+    padding: 10px 20px;
+    box-sizing: border-box;
     position: relative;
     z-index: 10;
 }
 
 .logo {
-    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    max-height: 54px;
+    max-width: 180px;
     background-color: #ffffff;
     border-radius: 4px;
     padding: 4px 8px;
-    transition: linear 0.2s;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s ease;
 }
 
 .logo:hover {
-    transform: scale(1.05);
+    transform: scale(1.04);
 }
 
-.logo img {
+.logo img,
+.logo .img3 {
     display: block;
-    max-width: 100%;
+    width: auto;
     height: auto;
+    max-height: 44px;
+    max-width: 160px;
+    object-fit: contain;
 }
 
 .btn {
