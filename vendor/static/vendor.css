@@ -1,91 +1,162 @@
-*{
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
-/*
-header{
-    position: absolute;
-    background-color: rgb(10, 10, 10);
-    padding: 0px 0xp 0px 200px;
-}
-*/
 
+html,
+body {
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    background-color: #131921;
+    color: white;
+    width: 100%;
+    padding: 12px 20px;
+    position: relative;
+    z-index: 10;
+}
 
 .logo {
-        position: absolute;
-        top: 0;
-        z-index: 1;
-        cursor: pointer;
-        background-color: #ffffff;
-        transition: linear .2s;
-    }
-
-.logo:hover{
-        transform: scale(1.05);
-
+    cursor: pointer;
+    background-color: #ffffff;
+    border-radius: 4px;
+    padding: 4px 8px;
+    transition: linear 0.2s;
 }
 
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.logo img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.home,
+.admin {
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.a {
+    text-decoration: none;
+    display: inline-block;
+    color: #ffffff;
+    transition: linear 0.1s;
+}
+
+.a:hover {
+    color: #ff6600;
+    transform: scale(1.07);
+}
+
+.back {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
+
+.body {
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 5px 5px 0px rgb(112, 110, 110);
+    width: 100%;
+    max-width: 520px;
+    margin: 40px auto;
+    padding: 32px 24px;
+    background-color: #ffffff;
+    position: relative;
+    z-index: 5;
+}
+
+.body form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.body form p {
+    padding-bottom: 6px;
+    text-align: left;
+}
+
+.body form input,
+.body form select,
+.body form textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 6px;
+    border: 1px solid #888;
+    border-radius: 6px;
+}
+
+.body form button {
+    width: 100%;
+    padding: 12px 16px;
+    font-size: 15px;
+    font-weight: bold;
+    background-color: #ff9900;
+    color: #131921;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.body form button:hover {
+    background-color: #e68a00;
+}
+
+/* Mobile / Phone adjustments */
+@media (max-width: 768px) {
     header {
-        position: absolute;
-        font-family: Verdana, Geneva, Tahoma, sans-serif;
-        position: absolute;
-        top: 0;
-        background-color: #131921;
-        color: white;
-        height: 12.4%;
+        flex-direction: column;
+        align-items: center;
+        padding: 12px 14px;
+    }
+
+    .btn {
+        justify-content: center;
+        gap: 16px;
         width: 100%;
-
     }
 
-    .body{
-        
-        text-align: center;
-        border: 1px solid black;
-        border-radius: 10px;
-        box-shadow: 5px 5px 0px rgb(112, 110, 110);
-        margin: 200px 550px 0px 550px;
-        padding: 50px 0px 50px 0px;
+    .body {
+        width: calc(100% - 24px);
+        max-width: 100%;
+        margin: 24px auto;
+        padding: 24px 16px;
     }
 
-    .body form p {
-        padding-bottom: 20px;
+    .body form input,
+    .body form select,
+    .body form textarea,
+    .body form button {
+        font-size: 16px;
     }
-    
-
-
-
-    body {
-        height: 100vh;
-    }
-
-     .a {
-        text-decoration: none;
-        
-         display: inline-block;
-        position: absolute;
-        color: #ffffff;
-        transition: linear .1s;
-    }
-
-    a{
-        text-decoration: none;
-        color: black;
-    }
-    .a:hover {
-        color: #ff6600;
-        transform: scale(1.07);
-    }
-
-    .home {
-        margin: 35px 0px 0px 1100px;
-    }
-
-    .back{
-        position: absolute;
-        top: 80px;
-        height: 120vh;
-        width: 220vh;
-        margin-left: -50px;
-        z-index: 10;
-    }
+}
